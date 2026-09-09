@@ -1,6 +1,6 @@
 # Hi, I'm Abdullahi (Olamilekan) Abdulwasiu 👋
 
-Software Engineering & Project Management student at **Turku University of Applied Sciences** (B.Eng, 2024–2028), based in Turku, Finland.
+Software Engineering & Project Management student at **Turku University of Applied Sciences** (B.Eng, 2024–2027), based in Turku, Finland.
 
 - 🔭 Building full-stack web apps in TypeScript — and learning project management in public.
 - 🌱 Backend Developer Intern at theFIRMA (server-side features, APIs, databases).
