@@ -5,7 +5,7 @@
 
 <img src="assets/whoami.svg" width="100%" alt="whoami: an ASCII portrait of me next to my current streak, longest streak, yearly contributions, active days, best day and contributions per month">
 
-**Abdullahi (Olamilekan) Abdulwasiu.** Backend developer and Software Engineering & Project Management student at Turku University of Applied Sciences, graduating July 2027. I build APIs and data layers in TypeScript and Python, and plan them like a project manager (PRY Foundation, IPMA ICB). Open to backend and full-stack roles in Finland, in Helsinki.
+**Abdullahi (Olamilekan) Abdulwasiu.** Software engineer and Software Engineering & Project Management student at Turku University of Applied Sciences, graduating July 2027. I build APIs and data layers in TypeScript and Python, and plan them like a project manager (PRY Foundation, IPMA ICB). Open to backend and full-stack roles in Finland, in Helsinki.
 
 <img src="assets/route.svg" width="100%" alt="Route from Lagos to Turku: cargo deliveries in Lagos 2021, BEng ICT in Turku 2024, backend developer internship at theFIRMA 2025, PRY, YKI and a hackathon win in 2026, graduating in 2027">
 
