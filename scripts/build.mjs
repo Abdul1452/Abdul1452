@@ -8,7 +8,6 @@
  * contribution grid and the numbers stay current without anyone touching it.
  *
  * Output (assets/):
- *   contributions.svg   $ ./contributions.sh   the last year, amber → blue
  *   whoami.svg          $ whoami               ASCII portrait + live stats
  *   route.svg           $ ./route.sh           Lagos 2021 → Turku 2027
  *   stack.svg           $ ./stack.sh           tools with their icons
@@ -126,56 +125,6 @@ function frame({ width, height, command, body, label }) {
   ${body}
 </svg>
 `
-}
-
-// ─── 1. Contributions ─────────────────────────────────────────────────────────
-
-function contributionsSvg() {
-  const width = 900, cell = 12, gap = 3, step = cell + gap
-  const left = 58, top = 96
-  // Pad the first week so rows line up with weekdays (Sunday = row 0, like GitHub).
-  const first = new Date(days[0].date + 'T00:00:00Z').getUTCDay()
-  const slots = [...Array(first).fill(null), ...days]
-  const weeks = Math.ceil(slots.length / 7)
-  const max = Math.max(1, ...days.map(d => d.count))
-  const level = c => (c === 0 ? -1 : Math.min(3, Math.floor((c / max) * 4 - 1e-9)))
-  let cells = '', monthsTxt = '', lastMonth = -1, lastLabelWeek = -9
-  // The first month is usually partial: only label it if it has 3+ weeks.
-  // (a first label on week 0 is skipped when the next month starts within 3 weeks)
-  const firstFull = slots.findIndex(d => d && d.date.endsWith('-01'))
-  const skipFirst = firstFull > 0 && Math.floor(firstFull / 7) < 3
-  slots.forEach((d, i) => {
-    if (!d) return
-    const w = Math.floor(i / 7), r = i % 7
-    const lv = level(d.count)
-    const fill = lv < 0 ? C.empty : C.levels[lv]
-    // Each column fades in a little after the one before it: the year "loads".
-    cells += `<rect x="${left + w * step}" y="${top + r * step}" width="${cell}" height="${cell}" rx="2.5" fill="${fill}" style="animation:fade .4s ease-out ${(w * 0.012).toFixed(3)}s both"><title>${d.count} on ${d.date}</title></rect>`
-    const m = new Date(d.date + 'T00:00:00Z').getUTCMonth()
-    if (r === 0 && m !== lastMonth && w < weeks - 1) {
-      // A partial first month would sit on top of the next label: skip it.
-      if (w - lastLabelWeek >= 3 && !(skipFirst && w === 0)) {
-        monthsTxt += `<text x="${left + w * step}" y="${top - 10}" font-size="11" fill="${C.ink3}">${MONTHS[m]}</text>`
-        lastLabelWeek = w
-      }
-      lastMonth = m
-    }
-  })
-  const dayLabels = [['Mon', 1], ['Wed', 3], ['Fri', 5]]
-    .map(([t, r]) => `<text x="${left - 10}" y="${top + r * step + 10}" font-size="11" fill="${C.ink3}" text-anchor="end">${t}</text>`).join('')
-  const gridBottom = top + 7 * step
-  const legend = ['less', ...C.levels.map((c, i) => i), 'more']
-  let lx = width - 24 - 170
-  const legendSvg = `<g font-size="11" fill="${C.ink3}">
-    <text x="${lx}" y="${gridBottom + 24}">less</text>
-    ${[C.empty, ...C.levels].map((c, i) => `<rect x="${lx + 34 + i * 16}" y="${gridBottom + 14}" width="12" height="12" rx="2.5" fill="${c}"/>`).join('')}
-    <text x="${lx + 34 + 5 * 16 + 4}" y="${gridBottom + 24}">more</text></g>`
-  void legend
-  const updated = (data.fetchedAt ?? '').slice(0, 10)
-  const body = `<g class="t">${monthsTxt}${dayLabels}${cells}
-    <text x="${left}" y="${gridBottom + 24}" font-size="12" fill="${C.ink2}"><tspan fill="${C.ink}" font-weight="600">${S.total.toLocaleString('en-US')}</tspan> contributions in the last year<tspan fill="${C.ink4}">  ·  updated ${updated}</tspan></text>
-    ${legendSvg}</g>`
-  return frame({ width, height: gridBottom + 44, command: './contributions.sh', body, label: `${S.total} GitHub contributions in the last year` })
 }
 
 // ─── 2. whoami: ASCII portrait + stats ────────────────────────────────────────
@@ -317,7 +266,6 @@ function linkSvg(link) {
 `
 }
 
-write('assets/contributions.svg', contributionsSvg())
 write('assets/whoami.svg', whoamiSvg())
 write('assets/route.svg', routeSvg())
 write('assets/stack.svg', stackSvg())

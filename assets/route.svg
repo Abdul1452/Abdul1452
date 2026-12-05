@@ -34,7 +34,7 @@
       <circle cx="450" cy="128" r="6" fill="#7b9cff" stroke="#7b9cff" stroke-width="2" />
       <text x="450" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2025</text>
       <text x="450" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">theFIRMA</text>
-      <text x="450" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="450" dy="0">first developer</tspan><tspan x="450" dy="15">internship</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 1.35s both">
+      <text x="450" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="450" dy="0">backend developer</tspan><tspan x="450" dy="15">internship</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 1.35s both">
       <circle cx="610" cy="128" r="6" fill="#7b9cff" stroke="#7b9cff" stroke-width="2" />
       <text x="610" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2026</text>
       <text x="610" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">Turku</text>
