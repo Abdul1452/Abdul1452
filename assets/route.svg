@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" role="img" aria-label="Route: Lagos 2021, Turku 2024, theFIRMA 2025, Turku 2026, next: 2027">
+  <title>Route: Lagos 2021, Turku 2024, theFIRMA 2025, Turku 2026, next: 2027</title>
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .prompt { fill: #9d978b; font-size: 13px; }
+    .prompt b { fill: #f2efe8; font-weight: 600; }
+    .cursor { animation: blink 1.1s steps(1) 4; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="213" rx="14" fill="#11110f" stroke="#2d2b27"/>
+  <g transform="translate(20 22)">
+    <circle r="5" fill="#ff5f57"/><circle cx="16" r="5" fill="#febc2e"/><circle cx="32" r="5" fill="#28c840"/>
+  </g>
+  <text class="t" x="878" y="26" text-anchor="end" font-size="11" fill="#6f6a60">abdul1452 / README.md</text>
+  <text class="t prompt" x="24" y="58">olamilekan@turku <tspan fill="#f0a842">~</tspan> $ <tspan fill="#f2efe8" font-weight="600">./route.sh --from lagos --to turku</tspan><tspan class="cursor" fill="#7b9cff"> ▍</tspan></text>
+  <defs><linearGradient id="arc" x1="130" x2="770" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f0a842"/><stop offset="1" stop-color="#7b9cff"/></linearGradient></defs>
+    <g class="t">
+      <path d="M130 128 H610" stroke="url(#arc)" stroke-width="2" fill="none" pathLength="1" stroke-dasharray="1" style="animation:draw 1.8s cubic-bezier(.23,1,.32,1) .2s both"/>
+      <path d="M610 128 H770" stroke="#7b9cff" stroke-width="2" stroke-dasharray="4 5" fill="none" opacity=".7"/>
+      <g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 0.30s both">
+      <circle cx="130" cy="128" r="6" fill="#f0a842" stroke="#f0a842" stroke-width="2" />
+      <text x="130" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2021</text>
+      <text x="130" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">Lagos</text>
+      <text x="130" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="130" dy="0">cargo deliveries</tspan><tspan x="130" dy="15">&amp; records</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 0.65s both">
+      <circle cx="290" cy="128" r="6" fill="#f0a842" stroke="#f0a842" stroke-width="2" />
+      <text x="290" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2024</text>
+      <text x="290" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">Turku</text>
+      <text x="290" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="290" dy="0">BEng ICT</tspan><tspan x="290" dy="15">begins</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 1.00s both">
+      <circle cx="450" cy="128" r="6" fill="#7b9cff" stroke="#7b9cff" stroke-width="2" />
+      <text x="450" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2025</text>
+      <text x="450" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">theFIRMA</text>
+      <text x="450" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="450" dy="0">first developer</tspan><tspan x="450" dy="15">internship</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 1.35s both">
+      <circle cx="610" cy="128" r="6" fill="#7b9cff" stroke="#7b9cff" stroke-width="2" />
+      <text x="610" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2026</text>
+      <text x="610" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">Turku</text>
+      <text x="610" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="610" dy="0">PRY · YKI</tspan><tspan x="610" dy="15">hackathon win</tspan></text></g><g style="animation:rise .5s cubic-bezier(.23,1,.32,1) 1.70s both">
+      <circle cx="770" cy="128" r="6" fill="#11110f" stroke="#7b9cff" stroke-width="2" stroke-dasharray="3 3"/>
+      <text x="770" y="86" text-anchor="middle" font-size="11" fill="#6f6a60">2027</text>
+      <text x="770" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#f2efe8">next</text>
+      <text x="770" y="156" text-anchor="middle" font-size="11" fill="#9d978b"><tspan x="770" dy="0">graduating.</tspan><tspan x="770" dy="15">your team?</tspan></text></g>
+      <text x="876" y="198" text-anchor="end" font-size="10.5" fill="#6f6a60">≈ 6,200 km · in transit</text></g>
+</svg>

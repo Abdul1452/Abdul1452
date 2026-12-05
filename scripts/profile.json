@@ -1,0 +1,207 @@
+{
+  "login": "Abdul1452",
+  "host": "olamilekan@turku",
+  "journey": [
+    {
+      "year": "2021",
+      "place": "Lagos",
+      "text": "cargo deliveries|& records"
+    },
+    {
+      "year": "2024",
+      "place": "Turku",
+      "text": "BEng ICT|begins"
+    },
+    {
+      "year": "2025",
+      "place": "theFIRMA",
+      "text": "first developer|internship"
+    },
+    {
+      "year": "2026",
+      "place": "Turku",
+      "text": "PRY · YKI|hackathon win"
+    },
+    {
+      "year": "2027",
+      "place": "next",
+      "text": "graduating.|your team?"
+    }
+  ],
+  "stack": [
+    {
+      "group": "backend",
+      "items": [
+        [
+          "nodedotjs",
+          "Node.js"
+        ],
+        [
+          "express",
+          "Express"
+        ],
+        [
+          "typescript",
+          "TypeScript"
+        ],
+        [
+          "prisma",
+          "Prisma"
+        ],
+        [
+          "zod",
+          "Zod"
+        ],
+        [
+          "python",
+          "Python"
+        ],
+        [
+          "hono",
+          "Hono"
+        ],
+        [
+          "fastapi",
+          "FastAPI",
+          "learning"
+        ]
+      ]
+    },
+    {
+      "group": "data & delivery",
+      "items": [
+        [
+          "postgresql",
+          "PostgreSQL"
+        ],
+        [
+          "drizzle",
+          "Drizzle"
+        ],
+        [
+          "docker",
+          "Docker"
+        ],
+        [
+          "githubactions",
+          "GitHub Actions"
+        ],
+        [
+          "lambda",
+          "AWS Lambda"
+        ],
+        [
+          "cloudflareworkers",
+          "Workers"
+        ],
+        [
+          "pytest",
+          "pytest"
+        ],
+        [
+          "postman",
+          "Postman"
+        ],
+        [
+          "apachekafka",
+          "Kafka",
+          "learning"
+        ],
+        [
+          "kubernetes",
+          "Kubernetes",
+          "learning"
+        ],
+        [
+          "scikitlearn",
+          "scikit-learn",
+          "learning"
+        ]
+      ]
+    },
+    {
+      "group": "frontend",
+      "items": [
+        [
+          "react",
+          "React"
+        ],
+        [
+          "vite",
+          "Vite"
+        ],
+        [
+          "tailwindcss",
+          "Tailwind"
+        ],
+        [
+          "nextdotjs",
+          "Next.js"
+        ],
+        [
+          "threedotjs",
+          "Three.js"
+        ]
+      ]
+    },
+    {
+      "group": "delivery practice",
+      "items": [
+        [
+          "",
+          "IPMA ICB"
+        ],
+        [
+          "",
+          "Scrum"
+        ],
+        [
+          "",
+          "WBS & PBS"
+        ],
+        [
+          "",
+          "risk registers"
+        ],
+        [
+          "",
+          "ADRs"
+        ],
+        [
+          "figma",
+          "Figma"
+        ],
+        [
+          "git",
+          "Git"
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "portfolio",
+      "label": "abdulwasiu.dev",
+      "kind": "portfolio",
+      "url": "https://abdulwasiu.dev"
+    },
+    {
+      "id": "linkedin",
+      "label": "linkedin",
+      "kind": "connect",
+      "url": "https://www.linkedin.com/in/abdullahi-abdulwasiu-82114a234/"
+    },
+    {
+      "id": "email",
+      "label": "email",
+      "kind": "write",
+      "url": "mailto:abdulwasiuabdullah@gmail.com"
+    },
+    {
+      "id": "orcid",
+      "label": "orcid",
+      "kind": "research",
+      "url": "https://orcid.org/0009-0009-9690-6846"
+    }
+  ]
+}

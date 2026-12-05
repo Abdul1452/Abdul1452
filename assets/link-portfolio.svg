@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="231" height="34" viewBox="0 0 231 34" role="img" aria-label="abdulwasiu.dev">
+  <title>abdulwasiu.dev</title>
+  <rect x="0.5" y="0.5" width="230" height="33" rx="9" fill="#11110f" stroke="#2d2b27"/>
+  <circle cx="16" cy="17" r="4" fill="#f0a842"/>
+  <text x="28" y="21.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9d978b">portfolio <tspan fill="#6f6a60">→</tspan> <tspan fill="#f2efe8" font-weight="600">abdulwasiu.dev</tspan></text>
+</svg>
