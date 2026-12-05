@@ -176,7 +176,7 @@ function whoamiSvg() {
     <g font-size="${fs}" fill="${C.ink2}" letter-spacing="0">${portrait}</g>
     <text x="34" y="${height - 32}" font-size="10.5" fill="${C.ink4}">abdullahi (olamilekan) abdulwasiu · turku, finland</text>
     ${tilesSvg}${chart}</g>`
-  return frame({ width, height, command: 'whoami', body, label: `Abdullahi Abdulwasiu: current streak ${S.current} days, longest ${S.longest}, ${S.total} contributions in the last year` })
+  return frame({ width, height, command: 'whoami', body, label: `Abdullahi (Olamilekan) Abdulwasiu: current streak ${S.current} days, longest ${S.longest}, ${S.total} contributions in the last year` })
 }
 
 // ─── 3. route: Lagos → Turku ──────────────────────────────────────────────────
