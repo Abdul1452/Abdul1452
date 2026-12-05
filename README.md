@@ -9,7 +9,7 @@
 
 <img src="assets/route.svg" width="100%" alt="Route from Lagos to Turku: cargo deliveries in Lagos 2021, BEng ICT in Turku 2024, backend developer internship at theFIRMA 2025, PRY, YKI and a hackathon win in 2026, graduating in 2027">
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack. Backend: Node.js, Express, TypeScript, Prisma, Zod, Python, Hono, learning FastAPI. Data and delivery: PostgreSQL, Drizzle, Docker, GitHub Actions, AWS Lambda, Cloudflare Workers, pytest, Postman, learning Kafka, Kubernetes and scikit-learn. Frontend: React, Vite, Tailwind, Next.js, Three.js. Delivery practice: IPMA ICB, Scrum, WBS and PBS, risk registers, ADRs, Figma, Git">
+<img src="assets/stack.svg" width="100%" alt="Tech stack. Backend: Node.js, Express, TypeScript, Prisma, Zod, Python, Hono, FastAPI. Data and delivery: PostgreSQL, Drizzle, Docker, GitHub Actions, AWS Lambda, Cloudflare Workers, pytest, Postman, Kafka, scikit-learn, learning Kubernetes. Frontend: React, Vite, Tailwind, Next.js, Three.js. Delivery practice: IPMA ICB, Scrum, WBS and PBS, risk registers, ADRs, Figma, Git">
 
 <a href="https://abdulwasiu.dev"><img src="assets/link-portfolio.svg" alt="Portfolio: abdulwasiu.dev"></a>
 <a href="https://www.linkedin.com/in/abdullahi-abdulwasiu-82114a234/"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a>

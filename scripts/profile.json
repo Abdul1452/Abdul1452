@@ -62,8 +62,7 @@
         ],
         [
           "fastapi",
-          "FastAPI",
-          "learning"
+          "FastAPI"
         ]
       ]
     },
@@ -104,8 +103,7 @@
         ],
         [
           "apachekafka",
-          "Kafka",
-          "learning"
+          "Kafka"
         ],
         [
           "kubernetes",
@@ -114,8 +112,7 @@
         ],
         [
           "scikitlearn",
-          "scikit-learn",
-          "learning"
+          "scikit-learn"
         ]
       ]
     },
