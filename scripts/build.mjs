@@ -9,7 +9,7 @@
  *
  * Output (assets/):
  *   whoami.svg          $ whoami               ASCII portrait + live stats
- *   route.svg           $ ./route.sh           Lagos 2021 → Turku 2027
+ *   route.svg           $ ./route.sh           Lagos 2021 → Turku 2028
  *   stack.svg           $ ./stack.sh           tools with their icons
  *   link-*.svg          one button per link
  *
@@ -204,7 +204,7 @@ function routeSvg() {
       <path d="M${x1 - gap} ${y} H${x1}" stroke="${C.blue}" stroke-width="2" stroke-dasharray="4 5" fill="none" opacity=".7"/>
       ${stopsSvg}
       <text x="${width - 24}" y="${height - 16}" text-anchor="end" font-size="10.5" fill="${C.ink4}">≈ 6,200 km · in transit</text></g>`
-  return frame({ width, height, command: './route.sh --from lagos --to turku', body, label: 'Route: Lagos 2021, Turku 2024, theFIRMA 2025, Turku 2026, next: 2027' })
+  return frame({ width, height, command: './route.sh --from lagos --to turku', body, label: 'Route: Lagos 2021, Turku 2024, theFIRMA 2025, Turku 2026, next: 2028' })
 }
 
 // ─── 4. stack ─────────────────────────────────────────────────────────────────
